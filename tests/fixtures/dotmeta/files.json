@@ -1,0 +1,21 @@
+{
+  "files": [
+    {
+      "file_id": 554,
+      "name": "Downloaded Thing (old upload)",
+      "file_name": "Downloaded Thing-123-1-0-1700000000.7z",
+      "category_name": "MAIN",
+      "category_id": 1,
+      "version": "1.0"
+    },
+    {
+      "file_id": 555,
+      "name": "Downloaded Thing",
+      "file_name": "Downloaded Thing 1.0.zip",
+      "category_name": "MAIN",
+      "category_id": 1,
+      "version": "1.0"
+    }
+  ],
+  "file_updates": []
+}

@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mo2-smart-updates"
+dynamic = ["version"]
+description = "Smart Updates and Smart Conflicts tools for Mod Organizer 2"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [
+    {name = "alazlam-labs"},
+]
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+test = [
+    "PyQt6>=6.7,<7",
+]
+dev = [
+    "PyQt6>=6.7,<7",
+    "pytest>=8",
+]
+
+[project.urls]
+Homepage = "https://github.com/alazlam-labs/mo2-smart-updates"
+Repository = "https://github.com/alazlam-labs/mo2-smart-updates"
+
+[project.scripts]
+mo2-smart-updates = "mo2_smart_updates.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["mo2_smart_updates*"]
+
+[tool.setuptools.dynamic]
+version = {attr = "mo2_smart_updates._version.__version__"}

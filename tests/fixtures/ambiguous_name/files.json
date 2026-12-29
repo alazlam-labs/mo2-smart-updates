@@ -1,0 +1,21 @@
+{
+  "files": [
+    {
+      "file_id": 901,
+      "name": "Twin Outfit A",
+      "file_name": "Twin Outfit A-125-1-0-1700000000.zip",
+      "category_name": "MAIN",
+      "category_id": 1,
+      "version": "3.0"
+    },
+    {
+      "file_id": 902,
+      "name": "Twin Outfit B",
+      "file_name": "Twin Outfit B-125-1-0-1700000000.zip",
+      "category_name": "MAIN",
+      "category_id": 1,
+      "version": "3.0"
+    }
+  ],
+  "file_updates": []
+}

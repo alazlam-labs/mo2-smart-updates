@@ -1,0 +1,21 @@
+{
+  "files": [
+    {
+      "file_id": 801,
+      "name": "sample_weather_mod",
+      "file_name": "sample_weather_mod_v1.0.zip",
+      "category_name": "MAIN",
+      "category_id": 1,
+      "version": "1.0"
+    },
+    {
+      "file_id": 802,
+      "name": "Sample Weather Changer",
+      "file_name": "Sample Weather Changer 117 1.1.0.7z",
+      "category_name": "MAIN",
+      "category_id": 1,
+      "version": "1.1.0"
+    }
+  ],
+  "file_updates": []
+}

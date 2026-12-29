@@ -1,0 +1,40 @@
+{
+  "files": [
+    {
+      "file_id": 5001,
+      "name": "Outfit A",
+      "file_name": "Outfit A-5001",
+      "category_id": 1,
+      "category_name": "MAIN",
+      "version": "1.0",
+      "mod_version": "1.0"
+    },
+    {
+      "file_id": 5002,
+      "name": "Outfit B",
+      "file_name": "Outfit B-5002",
+      "category_id": 1,
+      "category_name": "MAIN",
+      "version": "1.0",
+      "mod_version": "1.0"
+    },
+    {
+      "file_id": 5003,
+      "name": "Outfit B v1.1",
+      "file_name": "Outfit B v1.1-5003",
+      "category_id": 1,
+      "category_name": "MAIN",
+      "version": "1.1",
+      "mod_version": "1.1"
+    }
+  ],
+  "file_updates": [
+    {
+      "old_file_id": 5002,
+      "new_file_id": 5003,
+      "old_file_name": "Outfit B",
+      "new_file_name": "Outfit B v1.1",
+      "uploaded_timestamp": 1700000000
+    }
+  ]
+}

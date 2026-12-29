@@ -1,0 +1,40 @@
+{
+  "files": [
+    {
+      "file_id": 5101,
+      "name": "Outfit A v1.0",
+      "category_id": 1,
+      "category_name": "MAIN",
+      "version": "1.0"
+    },
+    {
+      "file_id": 5102,
+      "name": "Outfit A v1.1",
+      "category_id": 1,
+      "category_name": "MAIN",
+      "version": "1.1"
+    },
+    {
+      "file_id": 5103,
+      "name": "Outfit A v1.2",
+      "category_id": 1,
+      "category_name": "MAIN",
+      "version": "1.2",
+      "mod_version": "1.2"
+    }
+  ],
+  "file_updates": [
+    {
+      "old_file_id": 5101,
+      "new_file_id": 5102,
+      "old_file_name": "Outfit A v1.0",
+      "new_file_name": "Outfit A v1.1"
+    },
+    {
+      "old_file_id": 5102,
+      "new_file_id": 5103,
+      "old_file_name": "Outfit A v1.1",
+      "new_file_name": "Outfit A v1.2"
+    }
+  ]
+}

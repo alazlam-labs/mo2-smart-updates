@@ -1,0 +1,21 @@
+{
+  "files": [
+    {
+      "file_id": 1001,
+      "name": "Something Else A",
+      "file_name": "Something Else A-126-2-0-1700000000.zip",
+      "category_name": "MAIN",
+      "category_id": 1,
+      "version": "2.0"
+    },
+    {
+      "file_id": 1002,
+      "name": "Something Else B",
+      "file_name": "Something Else B-126-1-0-1700000000.zip",
+      "category_name": "MAIN",
+      "category_id": 1,
+      "version": "1.0"
+    }
+  ],
+  "file_updates": []
+}

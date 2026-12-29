@@ -1,0 +1,32 @@
+{
+  "files": [
+    {
+      "file_id": 5401,
+      "name": "Loop A",
+      "category_id": 1,
+      "category_name": "MAIN",
+      "version": "1.0"
+    },
+    {
+      "file_id": 5402,
+      "name": "Loop B",
+      "category_id": 1,
+      "category_name": "MAIN",
+      "version": "1.0"
+    }
+  ],
+  "file_updates": [
+    {
+      "old_file_id": 5401,
+      "new_file_id": 5402,
+      "old_file_name": "Loop A",
+      "new_file_name": "Loop B"
+    },
+    {
+      "old_file_id": 5402,
+      "new_file_id": 5401,
+      "old_file_name": "Loop B",
+      "new_file_name": "Loop A"
+    }
+  ]
+}
